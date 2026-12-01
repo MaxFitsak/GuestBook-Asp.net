@@ -10,8 +10,10 @@
     <mapping directory="$PROJECT_DIR$/../ASP.NET-Core.-SignalR_Chat" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../ASP.NET-Core.-Web-API-NET9" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../FIlmsRazorPages" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../Fresh" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../MaksymMusic" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../RulimAuto" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../Weather" vcs="Git" />
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
   </component>
 </project>

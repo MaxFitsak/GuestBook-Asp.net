@@ -50,7 +50,6 @@
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/rjimswa.dswa.cache.json
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
-/Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/scopedcss/bundle/WebGuestBook.styles.css
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/scopedcss/projectbundle/WebGuestBook.bundle.scp.css
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/compressed/pdz2oelzdk-{0}-lugek5hnai-lugek5hnai.gz
@@ -115,8 +114,6 @@
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/compressed/r1znfhg4h8-{0}-muycvpuwrr-muycvpuwrr.gz
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/compressed/78l1l35bo1-{0}-87fc7y1x7t-87fc7y1x7t.gz
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/compressed/we48gomx5n-{0}-jfsiqqwiad-jfsiqqwiad.gz
-/Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/compressed/frll2w3e9f-{0}-koayegzxq8-koayegzxq8.gz
-/Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/compressed/gakm5its0j-{0}-koayegzxq8-koayegzxq8.gz
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/staticwebassets.build.json
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/staticwebassets.build.json.cache
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/staticwebassets.development.json
@@ -129,3 +126,6 @@
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/WebGuestBook.genruntimeconfig.cache
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/ref/WebGuestBook.dll
 /Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/WebGuestBook.sourcelink.json
+/Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+/Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/compressed/frll2w3e9f-{0}-0vhw6jgu87-0vhw6jgu87.gz
+/Users/f1opl/RiderProjects/WebGuestBook/WebGuestBook/obj/Debug/net10.0/compressed/gakm5its0j-{0}-0vhw6jgu87-0vhw6jgu87.gz
