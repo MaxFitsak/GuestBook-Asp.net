@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebGuestBook")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5d425ca20a2dd5dd9970efb7295baa3a4dd65a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3dd7d17d2162cbec60933de49ca0f574bc08c73")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebGuestBook")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebGuestBook")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
